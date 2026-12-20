@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Habbit</title>
+<style>
+  body { font: 18px/1.5 system-ui, sans-serif; margin: 15vh auto; max-width: 22em; padding: 0 1em; text-align: center; }
+  a { display: inline-block; margin-top: 1em; padding: .7em 1.4em; border-radius: 2em; background: #00695c; color: #fff; text-decoration: none; }
+</style>
+</head>
+<body>
+<p>A banki engedélyezés véget ért.</p>
+<a id="back" href="habbit://callback">Vissza a Habbitbe</a>
+<script>
+  // A kódot és a state-et változatlanul adja tovább az appnak; máshová nem küldi.
+  var target = 'habbit://callback' + location.search;
+  document.getElementById('back').href = target;
+  location.replace(target);
+</script>
+</body>
+</html>
